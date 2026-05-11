@@ -6,4 +6,4 @@
 ## ブログ
 私のブログで使い方を解説している……かもしれません。
 - [Powershellでmp3のディスク枚数情報（セットのパート）を取得する](https://korimino.fc2.net/blog-entry-128.html)
-- [準備中...](https://korimino.fc2.net/blog-entry-129.html)
+- [Powershellでflacの総ディスク数を取得する](https://korimino.fc2.net/blog-entry-129.html)
