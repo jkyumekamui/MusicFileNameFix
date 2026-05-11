@@ -1,0 +1,2 @@
+# MusicFileNameFix
+音楽ファイルのファイル名をタグ情報から自動修正するPowerShellスクリプトです。自分用。
